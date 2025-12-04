@@ -1,0 +1,597 @@
+My Bro, [12/4/2025 9:12 AM]
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Routines in Kindergarten</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Comic Sans MS', 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            overflow: hidden;
+        }
+        
+        .container {
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+        
+        .slide {
+            background: white;
+            width: 90%;
+            height: 90%;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            padding: 60px;
+            display: none;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            animation: slideIn 0.5s ease;
+        }
+        
+        .slide.active {
+            display: flex;
+        }
+        
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        h1 {
+            font-size: 3.5em;
+            color: #667eea;
+            text-align: center;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        h2 {
+            font-size: 2.5em;
+            color: #764ba2;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .subtitle {
+            font-size: 1.8em;
+            color: #666;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        .vocab-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            width: 100%;
+            max-width: 1000px;
+        }
+        
+        .vocab-item {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            color: white;
+        }
+        
+        .vocab-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+        
+        .vocab-word {
+            font-size: 2em;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .vocab-translation {
+            font-size: 1.3em;
+            opacity: 0.9;
+        }
+        
+        .schedule-container {
+            width: 100%;
+            max-width: 900px;
+        }
+        
+        .schedule-item {
+            background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+            padding: 25px;
+            margin: 15px 0;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            font-size: 1.4em;
+            color: #333;
+            transition: transform 0.3s;
+        }
+        
+        .schedule-item:hover {
+            transform: translateX(10px);
+        }
+        
+        .schedule-time {
+            font-weight: bold;
+            margin-right: 30px;
+            background: white;
+            padding: 10px 20px;
+            border-radius: 10px;
+            min-width: 150px;
+            text-align: center;
+        }
+        
+        .phrases-container {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            width: 100%;
+            max-width: 800px;
+        }
+        
+        .phrase-item {
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            padding: 30px;
+            border-radius: 15px;
+
+My Bro, [12/4/2025 9:12 AM]
+font-size: 1.8em;
+            text-align: center;
+            color: #333;
+            transition: transform 0.3s;
+        }
+        
+        .phrase-item:hover {
+            transform: scale(1.03);
+        }
+        
+        .phrase-english {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .phrase-uzbek {
+            font-size: 0.8em;
+            color: #666;
+        }
+        
+        .navigation {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            display: flex;
+            gap: 15px;
+            z-index: 1000;
+        }
+        
+        .nav-btn {
+            background: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 10px;
+            font-size: 1.2em;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .nav-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+        
+        .slide-number {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            background: white;
+            padding: 10px 20px;
+            border-radius: 10px;
+            font-size: 1.2em;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .activity-box {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            padding: 40px;
+            border-radius: 20px;
+            width: 100%;
+            max-width: 900px;
+            text-align: center;
+        }
+        
+        .activity-title {
+            font-size: 2.2em;
+            color: #d63031;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+        
+        .activity-instructions {
+            font-size: 1.5em;
+            color: #333;
+            line-height: 1.8;
+            text-align: left;
+            margin-top: 20px;
+        }
+        
+        .activity-instructions li {
+            margin: 15px 0;
+        }
+        
+        .icon {
+            font-size: 4em;
+            margin-bottom: 20px;
+        }
+        
+        .dialogue-box {
+            background: #fff;
+            padding: 20px 30px;
+            border-radius: 15px;
+            margin: 15px 0;
+            border-left: 5px solid #667eea;
+            text-align: left;
+            font-size: 1.4em;
+        }
+        
+        .speaker {
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Slide 1: Title -->
+        <div class="slide active">
+            <div class="icon">🏫</div>
+            <h1>Daily Routines and Activities in Kindergarten</h1>
+            <p class="subtitle">Bolalar bog'chasida kundalik tartib va faoliyatlar</p>
+            <p class="subtitle" style="margin-top: 40px; font-size: 1.5em;">Kasbiy faoliyatda xorijiy til</p>
+        </div>
+
+        <!-- Slide 2: Learning Objectives -->
+        <div class="slide">
+            <h2>📚 Today's Goals</h2>
+            <div class="activity-box">
+                <div class="activity-instructions">
+                    <ul>
+                        <li>✅ Learn 15-20 new words about daily routines</li>
+                        <li>✅ Practice simple sentences in English</li>
+                        <li>✅ Role-play real kindergarten situations</li>
+                        <li>✅ Communicate with children in English</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+My Bro, [12/4/2025 9:12 AM]
+<!-- Slide 3: Time Expressions -->
+        <div class="slide">
+            <h2>⏰ Time Expressions</h2>
+            <div class="vocab-grid">
+                <div class="vocab-item">
+                    <div class="vocab-word">Morning</div>
+                    <div class="vocab-translation">Ertalab</div>
+                </div>
+                <div class="vocab-item">
+                    <div class="vocab-word">Afternoon</div>
+                    <div class="vocab-translation">Tushdan keyin</div>
+                </div>
+                <div class="vocab-item">
+                    <div class="vocab-word">Lunch time</div>
+                    <div class="vocab-translation">Tushlik vaqti</div>
+                </div>
+                <div class="vocab-item">
+                    <div class="vocab-word">Nap time</div>
+                    <div class="vocab-translation">Uyqu vaqti</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: Activities Part 1 -->
+        <div class="slide">
+            <h2>🎨 Daily Activities (1)</h2>
+            <div class="vocab-grid">
+                <div class="vocab-item">
+                    <div class="vocab-word">Arrive</div>
+                    <div class="vocab-translation">Kelmoq</div>
+                </div>
+                <div class="vocab-item">
+                    <div class="vocab-word">Greet</div>
+                    <div class="vocab-translation">Salomlashmoq</div>
+                </div>
+                <div class="vocab-item">
+                    <div class="vocab-word">Play</div>
+                    <div class="vocab-translation">O'ynamoq</div>
+                </div>
+                <div class="vocab-item">
+                    <div class="vocab-word">Eat</div>
+                    <div class="vocab-translation">Yemoq</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: Activities Part 2 -->
+        <div class="slide">
+            <h2>🎨 Daily Activities (2)</h2>
+            <div class="vocab-grid">
+                <div class="vocab-item">
+                    <div class="vocab-word">Sleep</div>
+                    <div class="vocab-translation">Uxlamoq</div>
+                </div>
+                <div class="vocab-item">
+                    <div class="vocab-word">Wash hands</div>
+                    <div class="vocab-translation">Qo'llarni yuvmoq</div>
+                </div>
+                <div class="vocab-item">
+                    <div class="vocab-word">Sing songs</div>
+                    <div class="vocab-translation">Qo'shiq kuylamoq</div>
+                </div>
+                <div class="vocab-item">
+                    <div class="vocab-word">Draw / Paint</div>
+                    <div class="vocab-translation">Rasm chizmoq</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 6: Useful Phrases -->
+        <div class="slide">
+            <h2>💬 Useful Phrases</h2>
+            <div class="phrases-container">
+                <div class="phrase-item">
+                    <div class="phrase-english">Good morning, children!</div>
+                    <div class="phrase-uzbek">Xayrli tong, bolalar!</div>
+                </div>
+                <div class="phrase-item">
+                    <div class="phrase-english">It's time to...</div>
+                    <div class="phrase-uzbek">... vaqti keldi</div>
+                </div>
+                <div class="phrase-item">
+                    <div class="phrase-english">Let's wash our hands</div>
+                    <div class="phrase-uzbek">Keling, qo'llarimizni yuvamiz</div>
+                </div>
+                <div class="phrase-item">
+                    <div class="phrase-english">Line up, please</div>
+                    <div class="phrase-uzbek">Safga turing, iltimos</div>
+                </div>
+            </div>
+        </div>
+
+My Bro, [12/4/2025 9:12 AM]
+<!-- Slide 7: Daily Schedule -->
+        <div class="slide">
+            <h2>📅 A Day in Kindergarten</h2>
+            <div class="schedule-container">
+                <div class="schedule-item">
+                    <div class="schedule-time">8:00 - 8:30</div>
+                    <div>Children arrive and greet the teacher</div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-time">8:30 - 9:00</div>
+                    <div>Morning circle time (songs, stories)</div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-time">9:00 - 10:00</div>
+                    <div>Free play and activities</div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-time">10:00 - 10:15</div>
+                    <div>Snack time</div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-time">11:30 - 12:00</div>
+                    <div>Lunch time</div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-time">12:00 - 14:00</div>
+                    <div>Nap time</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 8: Dialogue Example -->
+        <div class="slide">
+            <h2>💭 Sample Dialogue: Morning Greeting</h2>
+            <div class="activity-box">
+                <div class="dialogue-box">
+                    <div class="speaker">Teacher:</div>
+                    <div>Good morning, Aziza!</div>
+                </div>
+                <div class="dialogue-box">
+                    <div class="speaker">Child:</div>
+                    <div>Good morning, teacher!</div>
+                </div>
+                <div class="dialogue-box">
+                    <div class="speaker">Teacher:</div>
+                    <div>How are you today?</div>
+                </div>
+                <div class="dialogue-box">
+                    <div class="speaker">Child:</div>
+                    <div>I'm fine, thank you.</div>
+                </div>
+                <div class="dialogue-box">
+                    <div class="speaker">Teacher:</div>
+                    <div>Please sit down.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 9: Activity 1 -->
+        <div class="slide">
+            <h2>🎯 Activity 1: Matching Game</h2>
+            <div class="activity-box">
+                <div class="icon">🎴</div>
+                <div class="activity-title">Match the words with pictures!</div>
+                <div class="activity-instructions">
+                    <ul>
+                        <li>Work in groups of 5 students</li>
+                        <li>Match activity pictures with words</li>
+                        <li>First team to finish wins!</li>
+                        <li>Time: 8 minutes</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 10: Activity 2 -->
+        <div class="slide">
+            <h2>🎯 Activity 2: Role-Play</h2>
+            <div class="activity-box">
+                <div class="icon">🎭</div>
+                <div class="activity-title">Morning Greeting Scene</div>
+                <div class="activity-instructions">
+                    <ul>
+                        <li>Work in pairs</li>
+                        <li>One student = teacher</li>
+                        <li>One student = child</li>
+                        <li>Practice greeting dialogue</li>
+                        <li>3-4 pairs will perform for class</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+My Bro, [12/4/2025 9:12 AM]
+<!-- Slide 11: Activity 3 -->
+        <div class="slide">
+            <h2>🎯 Activity 3: Instructions Practice</h2>
+            <div class="activity-box">
+                <div class="icon">📢</div>
+                <div class="activity-title">Give instructions to children!</div>
+                <div class="activity-instructions">
+                    <p style="font-size: 1.8em; text-align: center; margin: 20px 0;">
+                        <strong>Examples:</strong>
+                    </p>
+                    <ul>
+                        <li>It's snack time. Wash your hands, please.</li>
+                        <li>It's nap time. Let's go to sleep.</li>
+                        <li>It's play time. Let's play outside.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 12: Practice Template -->
+        <div class="slide">
+            <h2>✍️ Writing Practice</h2>
+            <div class="activity-box">
+                <div class="activity-title">Complete the sentences:</div>
+                <div class="activity-instructions" style="text-align: center; font-size: 1.6em;">
+                    <p>In kindergarten, children arrive at _____.</p>
+                    <p>First, they _____.</p>
+                    <p>Then, they _____.</p>
+                    <p>At lunch time, they _____.</p>
+                    <p>After lunch, they _____.</p>
+                    <p>Finally, they go home at _____.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 13: Homework -->
+        <div class="slide">
+            <h2>📝 Homework</h2>
+            <div class="activity-box">
+                <div class="activity-instructions">
+                    <ul>
+                        <li><strong>Task 1:</strong> Write all new words in your notebook and memorize them</li>
+                        <li><strong>Task 2:</strong> Write a short text (8-10 sentences) about "A Day in Kindergarten"</li>
+                        <li><strong>Task 3:</strong> Practice 5 sentences about daily activities and memorize them</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 14: Review Questions -->
+        <div class="slide">
+            <h2>❓ Quick Review</h2>
+            <div class="activity-box">
+                <div class="activity-instructions" style="font-size: 1.8em; text-align: center;">
+                    <p style="margin: 20px 0;">What time do children arrive?</p>
+                    <p style="margin: 20px 0;">What do children do in the morning?</p>
+                    <p style="margin: 20px 0;">What do we say before lunch?</p>
+                    <p style="margin: 20px 0; color: #667eea;"><strong>(Wash your hands!)</strong></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 15: Thank You -->
+        <div class="slide">
+            <div class="icon">🌟</div>
+            <h1>Great Job Today!</h1>
+            <p class="subtitle">Ajoyib ishladingiz!</p>
+            <p class="subtitle" style="margin-top: 40px; font-size: 2em;">Thank You! 🎉</p>
+        </div>
+    </div>
+
+    <div class="slide-number">
+        <span id="currentSlide">1</span> / <span id="totalSlides">15</span>
+    </div>
+
+    <div class="navigation">
+        <button class="nav-btn" onclick="previousSlide()">◀️ Previous</button>
+        <button class="nav-btn" onclick="nextSlide()">Next ▶️</button>
+    </div>
+
+My Bro, [12/4/2025 9:12 AM]
+<script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const totalSlides = slides.length;
+        
+        document.getElementById('totalSlides').textContent = totalSlides;
+        
+        function showSlide(n) {
+            slides[currentSlide].classList.remove('active');
+            currentSlide = (n + totalSlides) % totalSlides;
+            slides[currentSlide].classList.add('active');
+            document.getElementById('currentSlide').textContent = currentSlide + 1;
+        }
+        
+        function nextSlide() {
+            showSlide(currentSlide + 1);
+        }
+        
+        function previousSlide() {
+            showSlide(currentSlide - 1);
+        }
+        
+        // Keyboard navigation
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'ArrowRight') nextSlide();
+            if (e.key === 'ArrowLeft') previousSlide();
+        });
+        
+        // Click on slide to advance
+        document.querySelector('.container').addEventListener('click', function(e) {
+            if (!e.target.classList.contains('nav-btn')) {
+                nextSlide();
+            }
+        });
+    </script>
+</body>
+</html>
